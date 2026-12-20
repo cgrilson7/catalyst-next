@@ -16,7 +16,8 @@ export default async function StatsPage({ searchParams }: { searchParams: Promis
   let days: { day: string; views: number }[] = [];
   let problem = "";
   try {
-    const store = getStore("ai-letter");
+    // Strong consistency, so a view shows up here right away instead of a minute later.
+    const store = getStore({ name: "ai-letter", consistency: "strong" });
     const { directories } = await store.list({ prefix: "views/", directories: true });
     days = await Promise.all(
       directories
