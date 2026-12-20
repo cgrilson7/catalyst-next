@@ -23,7 +23,7 @@ export default function AiLetterPage() {
       <header className="border-b-2 border-text bg-lilac px-6 pb-12 pt-6">
         <div className="mx-auto max-w-5xl">
           <Link href="/" className="inline-flex items-center gap-3 ">
-            <Image src="/swoosh-256.png" alt="" width={30} height={30} />
+            <Image src="/swoosh-512.png" alt="" width={120} height={120} />
             <span className="font-semibold">Catalyst Data Science</span>
           </Link>
           <h1 className="mt-12 max-w-3xl text-3xl font-bold tracking-tight md:text-4xl">

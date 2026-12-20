@@ -43,7 +43,7 @@ export default function Home() {
     <div className="mx-auto max-w-[90rem] divide-y-2 divide-text border-text min-[90rem]:border-x-2">
       <header className="flex flex-wrap items-center justify-between gap-x-8 gap-y-3 px-6 py-4 md:px-10">
         <span className="flex items-center gap-3 text-xl font-bold">
-          <Image src="/swoosh-256.png" alt="" width={36} height={36} />
+          <Image src="/swoosh-512.png" alt="" width={144} height={144} />
           Catalyst Data Science
         </span>
         <nav className="flex gap-6 font-semibold">
