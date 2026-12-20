@@ -10,5 +10,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 1,
     },
+    {
+      url: `${baseUrl}/ai-letter`,
+      lastModified: new Date("2026-12-20"),
+      changeFrequency: "monthly",
+      priority: 0.5,
+    },
   ];
 }
