@@ -1,0 +1,174 @@
+{
+  "note": "Winners of 2026 Senate elections who are not yet sitting senators. Each was confirmed against two sources on 2026-12-20: Wikipedia '2026 United States Senate elections' (race summary table) and Ballotpedia 'United States Senate elections, 2026'. Sherrod Brown (OH special, sworn in 2026-12-15), Kevin Hern (OK, sworn in 2026-11-30) and Ashley Moody (FL special) are already in congress-legislators as sitting senators. Delete this file's entries once congress-legislators lists the 120th Senate.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2026_United_States_Senate_elections",
+    "https://ballotpedia.org/United_States_Senate_elections,_2026"
+  ],
+  "winners": [
+    {
+      "state": "AL",
+      "first": "Barry",
+      "last": "Moore",
+      "name": "Barry Moore",
+      "party": "R",
+      "replaces": "Tommy Tuberville",
+      "bioguide": "M001212"
+    },
+    {
+      "state": "AK",
+      "first": "Mary",
+      "last": "Peltola",
+      "name": "Mary Peltola",
+      "party": "D",
+      "replaces": "Dan Sullivan",
+      "bioguide": "P000619"
+    },
+    {
+      "state": "IL",
+      "first": "Juliana",
+      "last": "Stratton",
+      "name": "Juliana Stratton",
+      "party": "D",
+      "replaces": "Richard J. Durbin",
+      "bioguide": null
+    },
+    {
+      "state": "IA",
+      "first": "Josh",
+      "last": "Turek",
+      "name": "Josh Turek",
+      "party": "D",
+      "replaces": "Joni Ernst",
+      "bioguide": null
+    },
+    {
+      "state": "KS",
+      "first": "Adam",
+      "last": "Hamilton",
+      "name": "Adam Hamilton",
+      "party": "D",
+      "replaces": "Roger Marshall",
+      "bioguide": null
+    },
+    {
+      "state": "KY",
+      "first": "Andy",
+      "last": "Barr",
+      "name": "Andy Barr",
+      "party": "R",
+      "replaces": "Mitch McConnell",
+      "bioguide": "B001282"
+    },
+    {
+      "state": "LA",
+      "first": "Julia",
+      "last": "Letlow",
+      "name": "Julia Letlow",
+      "party": "R",
+      "replaces": "Bill Cassidy",
+      "bioguide": "L000595"
+    },
+    {
+      "state": "ME",
+      "first": "Troy",
+      "last": "Jackson",
+      "name": "Troy Jackson",
+      "party": "D",
+      "replaces": "Susan M. Collins",
+      "bioguide": null
+    },
+    {
+      "state": "MI",
+      "first": "Abdul",
+      "last": "El-Sayed",
+      "name": "Abdul El-Sayed",
+      "party": "D",
+      "replaces": "Gary C. Peters",
+      "bioguide": null
+    },
+    {
+      "state": "MN",
+      "first": "Peggy",
+      "last": "Flanagan",
+      "name": "Peggy Flanagan",
+      "party": "D",
+      "replaces": "Tina Smith",
+      "bioguide": null
+    },
+    {
+      "state": "MS",
+      "first": "Scott",
+      "last": "Colom",
+      "name": "Scott Colom",
+      "party": "D",
+      "replaces": "Cindy Hyde-Smith",
+      "bioguide": null
+    },
+    {
+      "state": "MT",
+      "first": "Kurt",
+      "last": "Alme",
+      "name": "Kurt Alme",
+      "party": "R",
+      "replaces": "Steve Daines",
+      "bioguide": null
+    },
+    {
+      "state": "NH",
+      "first": "Chris",
+      "last": "Pappas",
+      "name": "Chris Pappas",
+      "party": "D",
+      "replaces": "Jeanne Shaheen",
+      "bioguide": "P000614"
+    },
+    {
+      "state": "NC",
+      "first": "Roy",
+      "last": "Cooper",
+      "name": "Roy Cooper",
+      "party": "D",
+      "replaces": "Thom Tillis",
+      "bioguide": null
+    },
+    {
+      "state": "SC",
+      "first": "Annie",
+      "last": "Andrews",
+      "name": "Annie Andrews",
+      "party": "D",
+      "replaces": "Darline Graham",
+      "bioguide": null
+    },
+    {
+      "state": "TX",
+      "first": "James",
+      "last": "Talarico",
+      "name": "James Talarico",
+      "party": "D",
+      "replaces": "John Cornyn",
+      "bioguide": null
+    },
+    {
+      "state": "WY",
+      "first": "Harriet",
+      "last": "Hageman",
+      "name": "Harriet Hageman",
+      "party": "R",
+      "replaces": "Cynthia M. Lummis",
+      "bioguide": "H001096"
+    }
+  ],
+  "leaving": [
+    {
+      "state": "MN",
+      "last": "Klobuchar",
+      "note": "Senator Klobuchar was elected governor of Minnesota and is due to be sworn in on January 4, 2027. Her Senate successor had not been named when this was checked."
+    },
+    {
+      "state": "TN",
+      "last": "Blackburn",
+      "note": "Senator Blackburn was elected governor of Tennessee and is due to take office on January 16, 2027. Her Senate successor had not been named when this was checked."
+    }
+  ]
+}

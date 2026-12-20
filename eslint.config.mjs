@@ -12,6 +12,9 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Netlify's local build output and the raw downloads for scripts/congress.
+    ".netlify/**",
+    ".cache/**",
   ]),
 ]);
 

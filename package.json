@@ -6,9 +6,15 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "congress:members": "node scripts/congress/build-members.mjs",
+    "congress:scan": "node scripts/congress/scan-sites.mjs",
+    "congress:zip": "node scripts/congress/build-zip-lookup.mjs",
+    "congress:public": "node scripts/congress/build-public.mjs",
+    "congress:refresh": "node scripts/congress/refresh.mjs"
   },
   "dependencies": {
+    "@netlify/blobs": "^11.1.15",
     "next": "16.1.1",
     "react": "19.2.3",
     "react-dom": "19.2.3"
