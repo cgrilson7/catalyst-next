@@ -5,8 +5,8 @@ import { useRef, useState } from "react";
 type Chamber = "House" | "Senate";
 
 const field =
-  "mt-1.5 w-full rounded-sm border border-line-strong bg-surface px-3 py-2.5 text-base text-text";
-const label = "block text-sm font-bold";
+  "mt-1.5 w-full border border-line-strong bg-surface px-3 py-2.5 text-base font-normal text-text";
+const label = "block text-sm font-semibold";
 
 export default function LetterBuilder() {
   const [chamber, setChamber] = useState<Chamber>("House");
@@ -120,21 +120,21 @@ export default function LetterBuilder() {
             ref={letterRef}
             readOnly
             value={letter}
-            className={`${field} h-[34rem] bg-surface-dim font-normal leading-relaxed`}
+            className={`${field} h-[34rem] bg-surface-dim leading-relaxed`}
           />
         </label>
         <div className="mt-4 flex flex-wrap items-center gap-3">
           <button
             type="button"
             onClick={() => copy(letter, "Letter")}
-            className="rounded-pill bg-brand px-6 py-3 font-bold text-white transition-colors hover:bg-brand-strong"
+            className="bg-brand px-5 py-2.5 font-semibold text-white"
           >
             Copy letter
           </button>
           <button
             type="button"
             onClick={() => copy(subject, "Subject")}
-            className="rounded-pill border border-line-strong px-6 py-3 font-bold transition-colors hover:border-brand"
+            className="border border-line-strong px-5 py-2.5 font-semibold"
           >
             Copy subject
           </button>

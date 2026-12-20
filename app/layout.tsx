@@ -1,15 +1,10 @@
 import type { Metadata } from "next";
-import { Nunito } from "next/font/google";
-import { config } from "@fortawesome/fontawesome-svg-core";
-import "@fortawesome/fontawesome-svg-core/styles.css";
+import { Libre_Franklin } from "next/font/google";
 import "./globals.css";
 
-// FontAwesome: CSS is imported above; stop the library injecting its own
-config.autoAddCss = false;
-
-const nunito = Nunito({
+const franklin = Libre_Franklin({
   subsets: ["latin"],
-  variable: "--font-nunito",
+  variable: "--font-franklin",
   display: "swap",
 });
 
@@ -18,21 +13,18 @@ const siteUrl = "https://catalystdatascience.com";
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Catalyst Data Science | Intelligent Applications",
+    default: "Catalyst Data Science | Apps and data systems",
     template: "%s | Catalyst Data Science",
   },
   description:
-    "Catalyst designs and builds intelligent applications for web, iOS, and Android: agentic AI, machine learning, and the data infrastructure behind them. Portland, Maine.",
+    "Catalyst builds apps for web, iOS, and Android, and the data systems behind them. Portland, Maine.",
   keywords: [
-    "agentic ai",
-    "ai agents",
     "product development",
     "ios app development",
     "android app development",
     "react native",
     "nextjs",
     "supabase",
-    "machine learning",
     "data science",
     "data infrastructure",
     "snowflake",
@@ -59,15 +51,15 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: siteUrl,
     siteName: "Catalyst Data Science",
-    title: "Catalyst Data Science | Intelligent Applications",
+    title: "Catalyst Data Science | Apps and data systems",
     description:
-      "Catalyst designs and builds intelligent applications for web, iOS, and Android: agentic AI, machine learning, and the data infrastructure behind them.",
+      "Catalyst builds apps for web, iOS, and Android, and the data systems behind them.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Catalyst Data Science | Intelligent Applications",
+    title: "Catalyst Data Science | Apps and data systems",
     description:
-      "Catalyst designs and builds intelligent applications for web, iOS, and Android: agentic AI, machine learning, and the data infrastructure behind them.",
+      "Catalyst builds apps for web, iOS, and Android, and the data systems behind them.",
   },
   robots: {
     index: true,
@@ -88,7 +80,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={nunito.variable}>
+    <html lang="en" className={franklin.variable}>
       <body className="antialiased">{children}</body>
     </html>
   );

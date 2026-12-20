@@ -1,0 +1,349 @@
+{
+ "through": "2026-12-19",
+ "winters": [
+  {
+   "start": 1941,
+   "inches": 39.9
+  },
+  {
+   "start": 1942,
+   "inches": 56.2
+  },
+  {
+   "start": 1943,
+   "inches": 69.1
+  },
+  {
+   "start": 1944,
+   "inches": 89.3
+  },
+  {
+   "start": 1945,
+   "inches": 75.9
+  },
+  {
+   "start": 1946,
+   "inches": 66.6
+  },
+  {
+   "start": 1947,
+   "inches": 78.2
+  },
+  {
+   "start": 1948,
+   "inches": 44.8
+  },
+  {
+   "start": 1949,
+   "inches": 70.8
+  },
+  {
+   "start": 1950,
+   "inches": 48.4
+  },
+  {
+   "start": 1951,
+   "inches": 105.5
+  },
+  {
+   "start": 1952,
+   "inches": 31.3
+  },
+  {
+   "start": 1953,
+   "inches": 49.7
+  },
+  {
+   "start": 1954,
+   "inches": 55.6
+  },
+  {
+   "start": 1955,
+   "inches": 116.5
+  },
+  {
+   "start": 1956,
+   "inches": 90
+  },
+  {
+   "start": 1957,
+   "inches": 88.9
+  },
+  {
+   "start": 1958,
+   "inches": 60.3
+  },
+  {
+   "start": 1959,
+   "inches": 93.4
+  },
+  {
+   "start": 1960,
+   "inches": 80.4
+  },
+  {
+   "start": 1961,
+   "inches": 91.6
+  },
+  {
+   "start": 1962,
+   "inches": 80.1
+  },
+  {
+   "start": 1963,
+   "inches": 79.6
+  },
+  {
+   "start": 1964,
+   "inches": 55.9
+  },
+  {
+   "start": 1965,
+   "inches": 74.7
+  },
+  {
+   "start": 1966,
+   "inches": 106.2
+  },
+  {
+   "start": 1967,
+   "inches": 58.9
+  },
+  {
+   "start": 1968,
+   "inches": 110
+  },
+  {
+   "start": 1969,
+   "inches": 68.1
+  },
+  {
+   "start": 1970,
+   "inches": 141.5
+  },
+  {
+   "start": 1971,
+   "inches": 91.7
+  },
+  {
+   "start": 1972,
+   "inches": 69.7
+  },
+  {
+   "start": 1973,
+   "inches": 41
+  },
+  {
+   "start": 1974,
+   "inches": 46.4
+  },
+  {
+   "start": 1975,
+   "inches": 74.1
+  },
+  {
+   "start": 1976,
+   "inches": 88.6
+  },
+  {
+   "start": 1977,
+   "inches": 77.2
+  },
+  {
+   "start": 1978,
+   "inches": 92.3
+  },
+  {
+   "start": 1979,
+   "inches": 27.5
+  },
+  {
+   "start": 1980,
+   "inches": 38.8
+  },
+  {
+   "start": 1981,
+   "inches": 85.3
+  },
+  {
+   "start": 1982,
+   "inches": 45.3
+  },
+  {
+   "start": 1983,
+   "inches": 70.6
+  },
+  {
+   "start": 1984,
+   "inches": 51.8
+  },
+  {
+   "start": 1985,
+   "inches": 51.3
+  },
+  {
+   "start": 1986,
+   "inches": 78.4
+  },
+  {
+   "start": 1987,
+   "inches": 62.3
+  },
+  {
+   "start": 1988,
+   "inches": 30.9
+  },
+  {
+   "start": 1989,
+   "inches": 69.8
+  },
+  {
+   "start": 1990,
+   "inches": 32.4
+  },
+  {
+   "start": 1991,
+   "inches": 58.6
+  },
+  {
+   "start": 1992,
+   "inches": 115.6
+  },
+  {
+   "start": 1993,
+   "inches": 76.2
+  },
+  {
+   "start": 1994,
+   "inches": 38.6
+  },
+  {
+   "start": 1995,
+   "inches": 123
+  },
+  {
+   "start": 1996,
+   "inches": 43.3
+  },
+  {
+   "start": 1997,
+   "inches": 54.5
+  },
+  {
+   "start": 1998,
+   "inches": 53.5
+  },
+  {
+   "start": 1999,
+   "inches": 41.1
+  },
+  {
+   "start": 2000,
+   "inches": 99.3
+  },
+  {
+   "start": 2001,
+   "inches": 32.6
+  },
+  {
+   "start": 2002,
+   "inches": 63.9
+  },
+  {
+   "start": 2003,
+   "inches": 46.7
+  },
+  {
+   "start": 2004,
+   "inches": 102.1
+  },
+  {
+   "start": 2005,
+   "inches": 47.3
+  },
+  {
+   "start": 2006,
+   "inches": 54.9
+  },
+  {
+   "start": 2007,
+   "inches": 103
+  },
+  {
+   "start": 2008,
+   "inches": 81.1
+  },
+  {
+   "start": 2009,
+   "inches": 37.1
+  },
+  {
+   "start": 2010,
+   "inches": 78.7
+  },
+  {
+   "start": 2011,
+   "inches": 43.9
+  },
+  {
+   "start": 2012,
+   "inches": 98
+  },
+  {
+   "start": 2013,
+   "inches": 83.4
+  },
+  {
+   "start": 2014,
+   "inches": 94.5
+  },
+  {
+   "start": 2015,
+   "inches": 51.8
+  },
+  {
+   "start": 2016,
+   "inches": 95.2
+  },
+  {
+   "start": 2017,
+   "inches": 91.9
+  },
+  {
+   "start": 2018,
+   "inches": 66
+  },
+  {
+   "start": 2019,
+   "inches": 59.6
+  },
+  {
+   "start": 2020,
+   "inches": 41.3
+  },
+  {
+   "start": 2021,
+   "inches": 44.1
+  },
+  {
+   "start": 2022,
+   "inches": 56.5
+  },
+  {
+   "start": 2023,
+   "inches": 38
+  },
+  {
+   "start": 2024,
+   "inches": 54.1
+  },
+  {
+   "start": 2025,
+   "inches": 63.7
+  },
+  {
+   "start": 2026,
+   "inches": 0
+  }
+ ]
+}

@@ -15,26 +15,26 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image", title, description },
 };
 
-const link = "font-semibold text-brand underline underline-offset-2 hover:text-brand-strong";
+const link = "font-semibold text-brand underline underline-offset-2";
 
 export default function AiLetterPage() {
   return (
     <div className="min-h-screen bg-surface text-text">
-      <header className="on-dark bg-ink px-6 pb-14 pt-6">
+      <header className="px-6 pb-4 pt-6">
         <div className="mx-auto max-w-5xl">
-          <Link href="/" className="inline-flex items-center gap-3">
-            <Image src="/logo.jpeg" alt="" width={30} height={30} className="rounded-sm" />
-            <span className="text-lg font-extrabold tracking-tight text-on-ink">Catalyst</span>
+          <Link href="/" className="inline-flex items-center gap-3 text-text no-underline">
+            <Image src="/logo.jpeg" alt="" width={30} height={30} />
+            <span className="font-semibold">Catalyst Data Science</span>
           </Link>
-          <h1 className="mt-12 max-w-3xl text-4xl font-extrabold tracking-tight text-on-ink md:text-5xl">
+          <h1 className="mt-12 max-w-3xl text-3xl font-semibold tracking-tight md:text-4xl">
             {title}
           </h1>
-          <p className="mt-5 max-w-2xl text-lg leading-relaxed text-on-ink-muted">
+          <p className="mt-5 max-w-2xl text-lg leading-relaxed text-text-muted">
             Fill in the blanks, copy the letter, and send it through your member&apos;s official
             website. It asks them to cosponsor a bill that would pause development of the most
             advanced AI systems until federal safety rules are in place.
           </p>
-          <p className="mt-4 text-sm text-on-ink-muted">By Colin Wilson, Portland, Maine</p>
+          <p className="mt-4 text-sm text-text-muted">By Colin Wilson, Portland, Maine</p>
         </div>
       </header>
 
@@ -43,7 +43,7 @@ export default function AiLetterPage() {
         <LetterBuilder />
 
         <section className="mt-16 max-w-2xl">
-          <h2 className="text-2xl font-extrabold tracking-tight">How to send it</h2>
+          <h2 className="text-2xl font-semibold tracking-tight">How to send it</h2>
           <ol className="mt-5 list-decimal space-y-3 pl-5 leading-relaxed text-text-muted">
             <li>
               Find{" "}
@@ -79,7 +79,7 @@ export default function AiLetterPage() {
         </section>
 
         <section className="mt-12 max-w-2xl">
-          <h2 className="text-2xl font-extrabold tracking-tight">Sources</h2>
+          <h2 className="text-2xl font-semibold tracking-tight">Sources</h2>
           <ul className="mt-5 list-disc space-y-3 pl-5 leading-relaxed text-text-muted">
             <li>
               <a className={link} href="https://www.govinfo.gov/content/pkg/BILLS-119hr10538ih/html/BILLS-119hr10538ih.htm">
