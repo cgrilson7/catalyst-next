@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
-import { Libre_Franklin } from "next/font/google";
+import { Outfit } from "next/font/google";
 import "./globals.css";
 
-const franklin = Libre_Franklin({
+const outfit = Outfit({
   subsets: ["latin"],
-  variable: "--font-franklin",
+  variable: "--font-outfit",
   display: "swap",
 });
 
@@ -80,7 +80,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={franklin.variable}>
+    <html lang="en" className={outfit.variable}>
       <body className="antialiased">{children}</body>
     </html>
   );

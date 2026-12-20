@@ -1,23 +1,27 @@
 @import "tailwindcss";
 
 :root {
-  --brand: #5b21b6; /* logo purple, used for links */
+  --brand: #5b21b6; /* logo purple */
+  --coral: #ff8a4c; /* logo coral */
+  --gold: #ffd23f; /* logo gold */
+  --lilac: #d5ccf7;
   --surface: #ffffff;
-  --surface-dim: #f6f6f7;
-  --text: #17151c;
-  --text-muted: #5d5a66;
-  --line-strong: #b9b6c2;
+  --surface-dim: #f5f2fd;
+  --text: #1f1a2b;
+  --text-muted: #57526a;
 }
 
 @theme inline {
   --color-brand: var(--brand);
+  --color-coral: var(--coral);
+  --color-gold: var(--gold);
+  --color-lilac: var(--lilac);
   --color-surface: var(--surface);
   --color-surface-dim: var(--surface-dim);
   --color-text: var(--text);
   --color-text-muted: var(--text-muted);
-  --color-line-strong: var(--line-strong);
 
-  --font-sans: var(--font-franklin), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-outfit), ui-sans-serif, system-ui, sans-serif;
 }
 
 @layer base {
@@ -26,40 +30,34 @@
     color: var(--text);
     font-family: var(--font-sans);
   }
-  a {
-    color: var(--brand);
-    text-decoration: underline;
-    text-decoration-thickness: 1px;
-    text-underline-offset: 0.2em;
-  }
-  a:hover {
-    text-decoration-thickness: 2px;
-  }
   :focus-visible {
-    outline: 2px solid var(--brand);
+    outline: 3px solid var(--brand);
     outline-offset: 3px;
+  }
+  .on-dark :focus-visible {
+    outline-color: #ffffff;
   }
 }
 
-/* Snowfall as type: font size is proportional to inches of snow. */
-.winters {
-  --px-per-inch: clamp(0.42px, 0.058vw, 0.85px);
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  column-gap: 1.1rem;
-  row-gap: 0.35rem;
-}
-.winters li {
-  white-space: nowrap;
-}
-.winter {
-  font-size: calc(var(--inches) * var(--px-per-inch));
-  font-weight: 600;
-  line-height: 1;
-  letter-spacing: -0.035em;
-}
-.inches {
-  font-size: 0.75rem;
-  color: var(--text-muted);
+@layer components {
+  .nav-link {
+    text-underline-offset: 0.3em;
+    text-decoration-thickness: 2px;
+  }
+  .nav-link:hover {
+    text-decoration-line: underline;
+  }
+  .btn {
+    display: inline-block;
+    border: 2px solid var(--text);
+    border-bottom-width: 6px;
+    border-radius: 10px;
+    padding: 0.7rem 1.4rem;
+    font-size: 1.125rem;
+    font-weight: 600;
+  }
+  .btn:active {
+    border-top-width: 6px;
+    border-bottom-width: 2px;
+  }
 }

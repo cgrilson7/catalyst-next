@@ -1,5 +1,4 @@
 import Image from "next/image";
-import snow from "./snow.json";
 
 const work = [
   {
@@ -35,96 +34,83 @@ const services = [
 ];
 
 const email = "team@catalystdatascience.com";
-const winters = snow.winters.slice(0, -1);
-const current = snow.winters[snow.winters.length - 1];
-const through = new Date(`${snow.through}T12:00:00Z`).toLocaleDateString("en-US", {
-  month: "long",
-  day: "numeric",
-  timeZone: "UTC",
-});
-const winterName = (start: number) => `${start}–${String(start + 1).slice(2)}`;
+const cell = "px-6 py-10 md:px-10 md:py-12";
+const split = "grid lg:grid-cols-[1fr_2fr]";
+const rows = "divide-y-2 divide-text border-t-2 border-text lg:border-l-2 lg:border-t-0";
 
 export default function Home() {
   return (
-    <div className="mx-auto max-w-7xl px-5 sm:px-8">
-      <header className="flex flex-wrap items-center justify-between gap-x-8 gap-y-3 py-6">
-        <span className="flex items-center gap-3 font-semibold">
-          <Image src="/logo.jpeg" alt="" width={28} height={28} />
+    <div className="mx-auto max-w-[90rem] divide-y-2 divide-text border-text min-[90rem]:border-x-2">
+      <header className="flex flex-wrap items-center justify-between gap-x-8 gap-y-3 px-6 py-4 md:px-10">
+        <span className="flex items-center gap-3 text-xl font-bold">
+          <Image src="/logo.jpeg" alt="" width={36} height={36} />
           Catalyst Data Science
         </span>
-        <nav className="flex gap-6">
-          <a href="#work">Work</a>
-          <a href="#services">Services</a>
-          <a href="#contact">Contact</a>
+        <nav className="flex gap-6 font-semibold">
+          <a className="nav-link" href="#work">Work</a>
+          <a className="nav-link" href="#services">Services</a>
+          <a className="nav-link" href="#contact">Contact</a>
         </nav>
       </header>
 
-      <main>
-        <h1 className="max-w-[24ch] pt-10 text-3xl font-semibold leading-tight tracking-tight sm:text-4xl md:pt-16">
-          Catalyst builds apps for web, iOS, and Android, and the data systems behind them.
-        </h1>
+      <main className="divide-y-2 divide-text">
+        <div className="bg-gold px-6 py-16 md:px-10 md:py-24">
+          <h1 className="max-w-[15ch] text-balance text-5xl font-bold leading-[1.02] tracking-tight sm:text-6xl md:text-7xl xl:text-8xl">
+            Catalyst builds apps, and the data systems behind them.
+          </h1>
+          <p className="mt-8 max-w-lg text-xl leading-relaxed">
+            Web, iOS, and Android, from design through release. Based in Portland, Maine.
+          </p>
+          <a href={`mailto:${email}`} className="btn mt-9 bg-surface">
+            Email Catalyst
+          </a>
+        </div>
 
-        <section className="pt-14 md:pt-20">
-          <h2 className="max-w-[60ch] text-lg leading-relaxed">
-            This is every winter in Portland, Maine, since 1941. The more it snowed, the bigger the
-            type.
-          </h2>
-          <ol className="winters mt-8">
-            {winters.map((w) => (
-              <li key={w.start}>
-                <span className="winter" style={{ "--inches": w.inches } as React.CSSProperties}>
-                  {winterName(w.start)}
-                </span>{" "}
-                <span className="inches">
-                  {w.inches.toFixed(1)}
-                  <span className="sr-only"> inches</span>
-                </span>
-              </li>
+        <section id="work" className={split}>
+          <div className={`${cell} bg-coral`}>
+            <h2 className="text-4xl font-bold tracking-tight md:text-5xl">Work</h2>
+          </div>
+          <div className={rows}>
+            {work.map((w) => (
+              <article key={w.title} className={cell}>
+                <h3 className="max-w-xl text-balance text-2xl font-bold leading-tight md:text-3xl">
+                  {w.title}
+                </h3>
+                <p className="mt-4 max-w-[62ch] text-lg leading-relaxed">{w.body}</p>
+              </article>
             ))}
-          </ol>
-          <p className="mt-8 max-w-[60ch] text-lg leading-relaxed">
-            {winterName(current.start)} so far:{" "}
-            {current.inches === 0 ? "no measurable snow" : `${current.inches.toFixed(1)} inches`}{" "}
-            through {through}.
-          </p>
-          <p className="mt-2 max-w-[60ch] text-sm text-text-muted">
-            The small numbers are inches of snowfall at the Portland Jetport, from NOAA daily
-            records. Three winters are missing a few days.
-          </p>
+          </div>
         </section>
 
-        <section id="work" className="max-w-[65ch] scroll-mt-8 pt-24 md:pt-36">
-          <h2 className="text-3xl font-semibold tracking-tight">Work</h2>
-          {work.map((w) => (
-            <article key={w.title} className="mt-10">
-              <h3 className="text-xl font-semibold">{w.title}</h3>
-              <p className="mt-2 text-lg leading-relaxed">{w.body}</p>
-            </article>
-          ))}
-        </section>
-
-        <section id="services" className="max-w-[65ch] scroll-mt-8 pt-24 md:pt-32">
-          <h2 className="text-3xl font-semibold tracking-tight">Services</h2>
-          {services.map((s) => (
-            <div key={s.title} className="mt-10">
-              <h3 className="text-xl font-semibold">{s.title}</h3>
-              <p className="mt-2 text-lg leading-relaxed">
-                {s.body} Built with {s.tools}.
-              </p>
-            </div>
-          ))}
+        <section id="services" className={split}>
+          <div className={`${cell} bg-lilac`}>
+            <h2 className="text-4xl font-bold tracking-tight md:text-5xl">Services</h2>
+          </div>
+          <div className={rows}>
+            {services.map((s) => (
+              <div key={s.title} className={cell}>
+                <h3 className="text-2xl font-bold md:text-3xl">{s.title}</h3>
+                <p className="mt-3 max-w-[62ch] text-lg leading-relaxed">
+                  {s.body} Built with {s.tools}.
+                </p>
+              </div>
+            ))}
+          </div>
         </section>
       </main>
 
-      <footer id="contact" className="scroll-mt-8 pb-12 pt-24 md:pt-32">
-        <h2 className="text-3xl font-semibold tracking-tight">Contact</h2>
-        <p className="mt-4 text-lg leading-relaxed">
-          Write to <a href={`mailto:${email}`}>{email}</a>.
-        </p>
-        <p className="mt-20 flex flex-wrap justify-between gap-x-8 gap-y-2 text-sm text-text-muted">
-          <span>Catalyst Data Science, Portland, Maine</span>
-          <a href="https://github.com/cgrilson7">GitHub</a>
-        </p>
+      <footer id="contact" className="on-dark bg-brand px-6 py-14 text-white md:px-10 md:py-20">
+        <h2 className="text-4xl font-bold tracking-tight md:text-5xl">Have something to build?</h2>
+        <a
+          href={`mailto:${email}`}
+          className="mt-5 inline-block break-all text-2xl underline decoration-2 underline-offset-8 hover:decoration-4 md:text-4xl"
+        >
+          {email}
+        </a>
+        <div className="mt-14 flex flex-wrap justify-between gap-x-8 gap-y-2">
+          <p>Catalyst Data Science, Portland, Maine</p>
+          <a className="underline underline-offset-4" href="https://github.com/cgrilson7">GitHub</a>
+        </div>
       </footer>
     </div>
   );

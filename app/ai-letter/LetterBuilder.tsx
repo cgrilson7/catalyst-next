@@ -5,7 +5,7 @@ import { useRef, useState } from "react";
 type Chamber = "House" | "Senate";
 
 const field =
-  "mt-1.5 w-full border border-line-strong bg-surface px-3 py-2.5 text-base font-normal text-text";
+  "mt-1.5 w-full rounded-md border-2 border-text bg-surface px-3 py-2.5 text-base font-normal text-text";
 const label = "block text-sm font-semibold";
 
 export default function LetterBuilder() {
@@ -127,14 +127,14 @@ export default function LetterBuilder() {
           <button
             type="button"
             onClick={() => copy(letter, "Letter")}
-            className="bg-brand px-5 py-2.5 font-semibold text-white"
+            className="btn bg-gold"
           >
             Copy letter
           </button>
           <button
             type="button"
             onClick={() => copy(subject, "Subject")}
-            className="border border-line-strong px-5 py-2.5 font-semibold"
+            className="btn bg-surface"
           >
             Copy subject
           </button>
